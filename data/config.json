@@ -9,9 +9,7 @@
     {
       "name": "Hacker News",
       "type": "hackernews",
-      "config": {
-        "limit": 10
-      }
+      "config": { "limit": 10 }
     }
   ]
 }
